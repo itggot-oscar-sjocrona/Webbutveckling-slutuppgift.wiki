@@ -5,3 +5,5 @@ En fanpage för "Game Of Thrones" med information och avsnitt från serien.
 * Iphone 5 - 320x568 display-pixlar
 * Ipad - 1024x768 display-pixlar
 * Desktop (>1024px)
+
+
