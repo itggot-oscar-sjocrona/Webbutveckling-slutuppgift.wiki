@@ -6,4 +6,4 @@ En fanpage för "Game Of Thrones" med information och avsnitt från serien.
 * Ipad - 1024x768 display-pixlar
 * Desktop (>1024px)
 
-[Skisser](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/tree/master/misc/skisser)
+## [Skisser](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/tree/master/misc/skisser) ##
