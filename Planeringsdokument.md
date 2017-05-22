@@ -1,5 +1,5 @@
 ## Sitebeskrivning ##
-En fanpage för "Game Of Thrones" med information och trailers från serien.
+En fanpage för "Game Of Thrones" med information och avsnitt från serien.
 
 ## Utvalda enheter och orientering ##
 * Iphone 5 - 320x568 display-pixlar
