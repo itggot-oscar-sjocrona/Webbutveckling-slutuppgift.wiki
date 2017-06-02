@@ -26,7 +26,10 @@ Bakgrunden består av en bild som är dess samma på alla sidor förutom home si
 Det som gäller generellt för headern är att den skall ha position fixed top:0 left:0 så att den följer med skärmen när du skrollar. Den skall även ha opacity:0,9 så att man till viss del kan se sidan bakom den.
 
 I ipad landscape och desktop läge så skall headern ha game of thrones logon längst till vänster och nav alternativen längst till höger. Nav alternativen skall vara jämnt fördelade över 70% av headerns bredd. Höjden på headern bör vara 10%
- av skärmen.(SE BILD)
+ av skärmen.(SE BILD)![Header](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/blob/master/misc/Stilguide%20bilder/header.PNG?raw=true)
+
 
 I iphone så skall headern istället vara fördelad i två delar den övre innehåller loggan och under den ligger meny alternativen på rad. Här kan du även dela in de olika delarna med #D3D3D3 borders för att headern inte skall kännas för tjock. Höjden på headern bör vara 20% av skärmen i iphone. (SE BILD)
+
+![Header Iphone](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/blob/master/misc/Stilguide%20bilder/header_iphone.PNG)
 
