@@ -17,4 +17,6 @@ Texten skall innehålla cirka 60 tecken per rad för att göra den så läsbar s
 * Bakgrundsfärgen är #222 och den används som bakgrund för cards, headern och liknande.
 
 # Bakgrund #
-Bakgrunden består av en bild som är dess samma på alla sidor förutom home sidan. Om bilden inte passa skärmstorleken på ett bra sätt så kan bakgrunden ha färgen #222. 
+Bakgrunden består av en bild som är dess samma på alla sidor förutom home sidan. Om bilden inte passar skärmstorleken på ett bra sätt (exempel home page iphone 5) så kan den ersättas med färgen #222. I detta fall så bör sekundärfärgen #D3D3D3 användas i bordern på blocken så det går att utskilja gränser.
+- [Standard Bakgrund](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/blob/master/site/img/background.jpg)
+[Home Bakgrund](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/blob/master/site/img/Game-of-Thrones-Iron-Throne.jpg)
