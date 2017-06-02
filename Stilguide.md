@@ -14,9 +14,19 @@ Texten skall innehålla cirka 60 tecken per rad för att göra den så läsbar s
 # Färger #
 * Primärfärgen på sidan är #fdb41a och den används främst för att framhäva rubriker, meny alternativ och text som ligger på direkt på bakgrundsfärgen. För att de skall synas tydligt.
 * Sekundärfärgena är #000000 och #D3D3D3 dessa används för att  framhäva block från bakgrundsbilden och för att dra till sig läsarens ögon. Används i borders och ramar.
-* Bakgrundsfärgen är #222 och den används som bakgrund för cards, headern och liknande.
+* Bakgrundsfärgen är #222 och den används som bakgrund för cards, headern och liknande.![Färger](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/blob/master/misc/Stilguide%20bilder/f%C3%A4rger.PNG?raw=true)
+
 
 # Bakgrund #
 Bakgrunden består av en bild som är dess samma på alla sidor förutom home sidan. Om bilden inte passar skärmstorleken på ett bra sätt (exempel home page iphone 5) så kan den ersättas med färgen #222. I detta fall så bör sekundärfärgen #D3D3D3 användas i bordern på blocken så det går att utskilja gränser.
 - [Standard Bakgrund](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/blob/master/site/img/background.jpg)
 - [Home Bakgrund](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/blob/master/site/img/Game-of-Thrones-Iron-Throne.jpg)
+
+# Header/nav #
+Det som gäller generellt för headern är att den skall ha position fixed top:0 left:0 så att den följer med skärmen när du skrollar. Den skall även ha opacity:0,9 så att man till viss del kan se sidan bakom den.
+
+I ipad landscape och desktop läge så skall headern ha game of thrones logon längst till vänster och nav alternativen längst till höger. Nav alternativen skall vara jämnt fördelade över 70% av headerns bredd. Höjden på headern bör vara 10%
+ av skärmen.(SE BILD)
+
+I iphone så skall headern istället vara fördelad i två delar den övre innehåller loggan och under den ligger meny alternativen på rad. Här kan du även dela in de olika delarna med #D3D3D3 borders för att headern inte skall kännas för tjock. Höjden på headern bör vara 20% av skärmen i iphone. (SE BILD)
+
