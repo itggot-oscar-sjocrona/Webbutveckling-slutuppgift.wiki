@@ -36,3 +36,4 @@ I iphone så skall headern istället vara fördelad i två delar den övre inneh
 # Cards #
 Cardsen på sidan är 300x400px och har en border på 3px i sekundärfärgen #000000 för att de ska bryta lite mot bakgrunden. På carden skall de översta 300x300px bestå av en bild och separeras från den nedre halvan av en 3px #000000 border. Den nedre halvan skall vara fylld med #222 och eventuell text.
 
+![Card](https://github.com/itggot-oscar-sjocrona/Webbutveckling-slutuppgift/blob/master/misc/Stilguide%20bilder/card.PNG?raw=true)
